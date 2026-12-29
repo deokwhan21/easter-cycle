@@ -134,3 +134,7 @@
 .fn-pop__go { display: inline-block; margin-top: .2rem; font-size: .66rem; color: var(--md-default-fg-color--light); }
 .md-typeset a.footnote-ref { padding: 0 .12em; border-radius: .15em; }
 .md-typeset a.footnote-ref:hover { background: var(--paper-2); }
+
+/* ---------- 부록 연표: 편지와 저작을 한 줄씩 ---------- */
+.md-typeset .chron-item { display: block; min-width: 17em; padding-left: 1em; text-indent: -1em; }
+.md-typeset .chron-item + .chron-item { margin-top: .25em; }
